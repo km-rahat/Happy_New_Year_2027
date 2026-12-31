@@ -1,0 +1,6 @@
+{
+  "name": "Happy New Year 2027",
+  "description": "An interactive, cinematic New Year 2027 night skyline and fireworks experience built with HTML5 Canvas and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
